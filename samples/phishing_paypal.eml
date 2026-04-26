@@ -1,0 +1,69 @@
+Return-Path: <alerts-noreply@secure-paypa1.com>
+Received: from mail.secure-paypa1.com (198.51.100.77) by mx.company.com
+    with ESMTP id abc123; Mon, 21 Apr 2026 03:14:22 +0000
+Received: from localhost (unknown [198.51.100.77])
+    by mail.secure-paypa1.com; Mon, 21 Apr 2026 03:14:20 +0000
+Authentication-Results: mx.company.com;
+    spf=fail smtp.mailfrom=secure-paypa1.com;
+    dkim=fail header.d=secure-paypa1.com;
+    dmarc=fail header.from=paypal.com
+From: "PayPal Security Team" <security@paypal.com>
+Reply-To: paypal-verify@secure-paypa1.com
+To: employee@company.com
+Subject: Unauthorized transaction detected - Verify your account immediately
+Date: Mon, 21 Apr 2026 03:14:20 +0000
+Message-ID: <fake-msg-001@secure-paypa1.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="boundary123"
+X-Mailer: PHPMailer 5.2.28
+
+--boundary123
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We have detected an unauthorized transaction on your PayPal account.
+Your account will be suspended within 24 hours unless you verify your identity immediately.
+
+Transaction details:
+  Amount: $847.99
+  Recipient: Unknown merchant
+  Location: Lagos, Nigeria
+
+To verify your account and cancel this transaction, click here:
+https://secure-paypa1.com/verify?id=8372&token=abc123
+
+If you do not verify within 24 hours, your account will be permanently locked.
+
+PayPal Security Team
+
+--boundary123
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>We have detected an <strong>unauthorized transaction</strong> on your PayPal account.</p>
+<p>Your account will be suspended within 24 hours unless you verify your identity immediately.</p>
+<p>Transaction details:</p>
+<ul>
+  <li>Amount: $847.99</li>
+  <li>Recipient: Unknown merchant</li>
+  <li>Location: Lagos, Nigeria</li>
+</ul>
+<p>To verify your account and cancel this transaction:</p>
+<p><a href="https://secure-paypa1.com/verify?id=8372&token=abc123">https://www.paypal.com/verify</a></p>
+<p>If you do not verify within 24 hours, your account will be permanently locked.</p>
+<p>PayPal Security Team</p>
+</body>
+</html>
+
+--boundary123
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12; name="transaction_details.xlsm"
+Content-Disposition: attachment; filename="transaction_details.xlsm"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAIAFake0123456789Base64EncodedMaliciousContent
+VGhpcyBpcyBhIGZha2UgbWFsaWNpb3VzIGF0dGFjaG1lbnQ=
+
+--boundary123--

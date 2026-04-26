@@ -1,0 +1,53 @@
+Return-Path: <no-reply@m1crosoft-security.com>
+Received: from smtp.m1crosoft-security.com (203.0.113.42) by mx.company.com
+    with ESMTP id ghi789; Tue, 22 Apr 2026 01:45:11 +0000
+Authentication-Results: mx.company.com;
+    spf=fail smtp.mailfrom=m1crosoft-security.com;
+    dkim=none;
+    dmarc=fail header.from=microsoft.com
+From: "security@microsoft.com" <account-security@m1crosoft-security.com>
+To: admin@company.com
+Subject: Action Required: Unusual sign-in activity on your Microsoft account
+Date: Tue, 22 Apr 2026 01:45:10 +0000
+Message-ID: <fake-msg-002@m1crosoft-security.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="boundary456"
+
+--boundary456
+Content-Type: text/plain; charset="utf-8"
+
+Your Microsoft account has unusual sign-in activity.
+
+We detected a sign-in attempt from:
+  Location: Moscow, Russia
+  IP: 203.0.113.42
+  Time: April 22, 2026 01:44 UTC
+
+If this wasn't you, reset your password immediately:
+https://m1crosoft-security.com/reset?user=admin&token=xyz789
+
+If you don't take action within 48 hours, your account will be locked.
+
+Microsoft Security Team
+
+--boundary456
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Your Microsoft account has <b>unusual sign-in activity</b>.</p>
+<p>We detected a sign-in attempt from:</p>
+<ul>
+  <li>Location: Moscow, Russia</li>
+  <li>IP: 203.0.113.42</li>
+  <li>Time: April 22, 2026 01:44 UTC</li>
+</ul>
+<p>If this wasn't you, reset your password immediately:</p>
+<p><a href="https://m1crosoft-security.com/reset?user=admin&token=xyz789">https://login.microsoft.com/reset</a></p>
+<p><a href="https://bit.ly/3xFakeLink">Review recent activity</a></p>
+<p>If you don't take action within 48 hours, your account will be locked.</p>
+<p>Microsoft Security Team</p>
+</body>
+</html>
+
+--boundary456--

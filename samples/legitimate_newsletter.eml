@@ -1,0 +1,27 @@
+Return-Path: <newsletter@company.com>
+Received: from mail.company.com (10.0.0.5) by mx.company.com
+    with ESMTP id def456; Mon, 21 Apr 2026 09:30:00 +0000
+Authentication-Results: mx.company.com;
+    spf=pass smtp.mailfrom=company.com;
+    dkim=pass header.d=company.com;
+    dmarc=pass header.from=company.com
+From: "Company Newsletter" <newsletter@company.com>
+To: employee@company.com
+Subject: Weekly Engineering Update - April 21
+Date: Mon, 21 Apr 2026 09:30:00 +0000
+Message-ID: <newsletter-2026-04-21@company.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi team,
+
+Here's this week's engineering update:
+
+1. API v2 migration is on track for May launch
+2. New monitoring dashboards are live: https://grafana.company.com/d/api-health
+3. Reminder: security training deadline is Friday
+
+If you have questions, reply to this email or ping #engineering on Slack.
+
+Best,
+Engineering Team
